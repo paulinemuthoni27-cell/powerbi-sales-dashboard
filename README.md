@@ -5,6 +5,17 @@
 This project is an interactive Power BI Sales Dashboard created to analyze sales performance, profitability, orders, and customer segments using the Superstore dataset.
 
 The dashboard provides an overview of business performance from 2014–2017 and allows users to explore the data using interactive filters.
+## ⭐ Project Highlights
+
+- 📊 Interactive Power BI sales performance dashboard
+- 💰 $2.30M total sales analyzed
+- 📈 $286.40K total profit
+- 📦 5K+ orders analyzed
+- 🎯 12.47% overall profit margin
+- 🌍 Regional, category, segment, and yearly analysis
+- 🔎 Interactive slicers for dynamic exploration
+- 🧮 DAX measures for business KPIs
+- 🛠️ Data preparation using Power Query
 
 ## Objectives
 
@@ -15,6 +26,16 @@ The dashboard provides an overview of business performance from 2014–2017 and 
 - Analyze sales by customer segment
 - Identify yearly sales trends
 - Calculate and monitor profit margin
+ ## ❓ Business Questions
+
+This dashboard was designed to answer questions such as:
+
+1. Which product categories generate the most sales?
+2. Which regions contribute the most revenue?
+3. Which customer segments generate the highest sales?
+4. How have sales changed over time?
+5. What is the overall profitability of the business?
+6. How can sales and profitability performance be monitored interactively?
 
 ## Key Metrics
 
@@ -43,7 +64,16 @@ The dashboard provides an overview of business performance from 2014–2017 and 
 - **Customer segments contribute differently:** The dashboard shows differences in sales performance across customer segments, helping identify the most valuable customer groups.
 - **Sales trends change over time:** Yearly analysis reveals changes in sales performance between 2014 and 2017, providing insight into business growth and fluctuations.
 - **Interactive analysis:** Region, category, customer segment, and order-date filters allow users to explore performance from different perspectives.
-- 
+## Business Recommendations
+
+Based on the analysis, the following recommendations can help improve sales performance and profitability:
+
+- Focus on high-performing product categories and regions to maximize revenue opportunities.
+- Investigate low-profit products and categories to identify opportunities for cost reduction or pricing adjustments.
+- Develop targeted strategies for customer segments with strong sales potential.
+- Monitor regional sales performance to identify underperforming areas and opportunities for growth.
+- Use yearly sales trends to support forecasting and future sales planning.
+- Monitor profit margins alongside sales revenue to ensure that increased sales translate into sustainable profitability.
  ## Skills Demonstrated
 
 - Data cleaning and transformation using Power Query
