@@ -5,17 +5,17 @@
 This project is an interactive Power BI Sales Dashboard created to analyze sales performance, profitability, orders, and customer segments using the Superstore dataset.
 
 The dashboard provides an overview of business performance from 2014–2017 and allows users to explore the data using interactive filters.
-## ⭐ Project Highlights
+##  Project Highlights
 
-- 📊 Interactive Power BI sales performance dashboard
-- 💰 $2.30M total sales analyzed
-- 📈 $286.40K total profit
-- 📦 5K+ orders analyzed
-- 🎯 12.47% overall profit margin
-- 🌍 Regional, category, segment, and yearly analysis
-- 🔎 Interactive slicers for dynamic exploration
-- 🧮 DAX measures for business KPIs
-- 🛠️ Data preparation using Power Query
+-  Interactive Power BI sales performance dashboard
+-  $2.30M total sales analyzed
+-  $286.40K total profit
+-  5K+ orders analyzed
+-  12.47% overall profit margin
+-  Regional, category, segment, and yearly analysis
+-  Interactive slicers for dynamic exploration
+-  DAX measures for business KPIs
+-  Data preparation using Power Query
 
 ## Objectives
 
