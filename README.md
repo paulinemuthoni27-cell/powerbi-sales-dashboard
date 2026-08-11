@@ -1,3 +1,4 @@
+<img width="619" height="306" alt="sales-dashboard" src="https://github.com/user-attachments/assets/327a87c9-be9b-47fc-b323-1a1f39d7ec77" />
 # Power BI Sales Dashboard
 
 ## Project Overview
