@@ -150,4 +150,4 @@ Pauline Mucina
 Data Analyst | Power BI | SQL | Excel | Python
 ## Dashboard Preview
 
-![Power BI Sales Dashboard](./Sales%20Dashboard/Images/sales-dashboard.png)
+![Power BI Sales Dashboard](https://github.com/paulinemuthoni27-cell/powerbi-sales-dashboard/blob/main/Sales%20Dashboard/Images/sales-dashboard.png?raw=true)
