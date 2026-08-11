@@ -26,7 +26,7 @@ The dashboard provides an overview of business performance from 2014–2017 and 
 - Analyze sales by customer segment
 - Identify yearly sales trends
 - Calculate and monitor profit margin
- ## ❓ Business Questions
+ ## Business Questions
 
 This dashboard was designed to answer questions such as:
 
