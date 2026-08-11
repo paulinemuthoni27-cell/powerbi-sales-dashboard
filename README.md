@@ -58,3 +58,6 @@ Author
 Pauline Mucina
 
 Data Analyst | Power BI | SQL | Excel | Python
+## Dashboard Preview
+
+![Power BI Sales Dashboard](Sales%20Dashboard/Images/sales-dashboard.png)
