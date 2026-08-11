@@ -60,6 +60,40 @@ The dashboard provides an overview of business performance from 2014–2017 and 
 This project demonstrates how raw sales data can be transformed into an interactive business intelligence dashboard that supports performance monitoring and data-driven decision-making.
 
 The analysis provides a clear view of sales, profit, orders, product categories, regions, and customer segments, enabling users to identify trends and areas of business opportunity.
+## How I Built This
+
+1. **Data Preparation**
+   - Imported the Superstore dataset into Power BI.
+   - Cleaned and transformed the data using Power Query.
+   - Checked data types and prepared the dataset for analysis.
+
+2. **Data Modeling**
+   - Created relationships between relevant fields.
+   - Structured the data model for efficient analysis.
+
+3. **DAX Analysis**
+   - Created measures for:
+     - Total Sales
+     - Total Profit
+     - Total Orders
+     - Profit Margin
+
+4. **Dashboard Development**
+   - Designed interactive visuals to analyze sales performance.
+   - Added KPIs for quick performance monitoring.
+   - Used charts to compare categories, regions, years, and customer segments.
+   - Added interactive filters for deeper exploration.
+
+5. **Documentation**
+   - Organized the dataset, Power BI file, and dashboard screenshot in GitHub.
+   - Documented the project objectives, insights, tools, and results in this README.
+ ## Project Files
+
+| File | Description |
+|---|---|
+| [Power BI Dashboard](Sales%20Dashboard/Power%20BI%20File/PowerBI-Sales-Dashboard.pbix) | Interactive Power BI dashboard |
+| [Dataset](Sales%20Dashboard/Data/Sample%20-%20Superstore.csv) | Superstore sales dataset |
+| [Dashboard Screenshot](Sales%20Dashboard/Images/sales-dashboard.png) | Preview of the completed dashboard |
 
 ## Tools Used
 
