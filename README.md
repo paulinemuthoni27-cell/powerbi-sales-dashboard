@@ -34,6 +34,32 @@ The dashboard provides an overview of business performance from 2014–2017 and 
 - Total Orders KPI
 - Profit Margin KPI
 - Interactive filters for Region, Category, Segment, and Order Date
+  ## Key Insights
+
+- **Strong overall sales performance:** The business generated approximately **$2.30M in total sales** across the 2014–2017 period.
+- **Healthy profitability:** Total profit was approximately **$286.40K**, resulting in a **12.47% profit margin**.
+- **Technology leads sales:** The **Technology** category recorded the highest sales compared with Furniture and Office Supplies.
+- **Regional performance varies:** Sales performance differed across regions, highlighting opportunities to identify high-performing markets and areas requiring improvement.
+- **Customer segments contribute differently:** The dashboard shows differences in sales performance across customer segments, helping identify the most valuable customer groups.
+- **Sales trends change over time:** Yearly analysis reveals changes in sales performance between 2014 and 2017, providing insight into business growth and fluctuations.
+- **Interactive analysis:** Region, category, customer segment, and order-date filters allow users to explore performance from different perspectives.
+- 
+  ## Skills Demonstrated
+
+- Data cleaning and transformation using Power Query
+- Data modeling in Power BI
+- DAX measures and calculations
+- KPI development and performance tracking
+- Data visualization and dashboard design
+- Sales and profitability analysis
+- Business insights and storytelling with data
+- Interactive filtering and data exploration
+
+## Project Outcome
+
+This project demonstrates how raw sales data can be transformed into an interactive business intelligence dashboard that supports performance monitoring and data-driven decision-making.
+
+The analysis provides a clear view of sales, profit, orders, product categories, regions, and customer segments, enabling users to identify trends and areas of business opportunity.
 
 ## Tools Used
 
