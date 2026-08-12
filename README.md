@@ -77,12 +77,20 @@ This dashboard was designed to answer questions such as:
 
 Based on the analysis, the following recommendations can help improve sales performance and profitability:
 
-- Focus on high-performing product categories and regions to maximize revenue opportunities.
-- Investigate low-profit products and categories to identify opportunities for cost reduction or pricing adjustments.
-- Develop targeted strategies for customer segments with strong sales potential.
-- Monitor regional sales performance to identify underperforming areas and opportunities for growth.
-- Use yearly sales trends to support forecasting and future sales planning.
-- Monitor profit margins alongside sales revenue to ensure that increased sales translate into sustainable profitability.
+1. **Prioritize the Technology category:** Technology generated the highest sales, so the business should continue investing in high-performing technology products while monitoring their profitability.
+
+2. **Investigate South region performance:** South recorded the lowest regional sales at approximately **$391.7K**. Further analysis should identify whether the gap is driven by customer demand, product availability, pricing, or sales coverage.
+
+3. **Leverage high-performing regions:** The West and East regions generated the highest sales. Successful sales strategies from these regions could be studied and adapted to lower-performing markets.
+
+4. **Strengthen Consumer-segment strategies:** Since Consumer customers contribute the largest share of sales, targeted promotions, customer retention strategies, and personalized offers could help increase revenue from this segment.
+
+5. **Monitor profitability alongside sales:** High sales do not always translate into high profits. Management should monitor profit margins by category, region, and customer segment to identify areas where sales growth may not be generating sufficient returns.
+
+6. **Use yearly trends for planning:** The upward sales trend through 2017 can support future sales forecasting, inventory planning, and resource allocation.
+
+7. **Investigate low-profit products:** Products or categories generating relatively low profits should be reviewed for pricing, discounting, shipping costs, and other factors that may be reducing profitability.
+
  ## Skills Demonstrated
 
 - Data cleaning and transformation using Power Query
