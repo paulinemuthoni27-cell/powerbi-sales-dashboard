@@ -60,7 +60,7 @@ This dashboard was designed to answer questions such as:
 
 - **Strong overall sales performance:** The business generated approximately **$2.30M in total sales** across the 2014–2017 period, indicating substantial sales activity across the Superstore business.
 
-- **Healthy overall profitability:** Total profit was approximately **$286.40K**, producing an overall **12.47% profit margin**.
+- **Strong overall profitability:** Total profit was approximately **$286.40K**, producing an overall **12.47% profit margin**.
 
 - **Technology was the leading category:** Technology generated the highest sales at approximately **$839.89K**, followed by Furniture at **$754.75K** and Office Supplies at **$731.89K**.
 
