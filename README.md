@@ -56,15 +56,23 @@ This dashboard was designed to answer questions such as:
 - Total Orders KPI
 - Profit Margin KPI
 - Interactive filters for Region, Category, Segment, and Order Date
- ## Key Insights
+## Key Insights
 
-- **Strong overall sales performance:** The business generated approximately **$2.30M in total sales** across the 2014–2017 period.
-- **Healthy profitability:** Total profit was approximately **$286.40K**, resulting in a **12.47% profit margin**.
-- **Technology leads sales:** The **Technology** category recorded the highest sales compared with Furniture and Office Supplies.
-- **Regional performance varies:** Sales performance differed across regions, highlighting opportunities to identify high-performing markets and areas requiring improvement.
-- **Customer segments contribute differently:** The dashboard shows differences in sales performance across customer segments, helping identify the most valuable customer groups.
-- **Sales trends change over time:** Yearly analysis reveals changes in sales performance between 2014 and 2017, providing insight into business growth and fluctuations.
-- **Interactive analysis:** Region, category, customer segment, and order-date filters allow users to explore performance from different perspectives.
+- **Strong overall sales performance:** The business generated approximately **$2.30M in total sales** across the 2014–2017 period, indicating substantial sales activity across the Superstore business.
+
+- **Healthy overall profitability:** Total profit was approximately **$286.40K**, producing an overall **12.47% profit margin**.
+
+- **Technology was the leading category:** Technology generated the highest sales at approximately **$839.89K**, followed by Furniture at **$754.75K** and Office Supplies at **$731.89K**.
+
+- **West was the strongest region:** The West region generated the highest sales at approximately **$739.81K**, followed by East at **$691.83K**, Central at **$503.17K**, and South at **$391.72K**.
+
+- **Regional performance varied significantly:** The difference between the highest-performing West region and the lowest-performing South region suggests opportunities to investigate factors such as customer demand, product mix, and regional sales strategies.
+
+- **Sales increased over time:** The yearly sales analysis shows an overall upward trend between 2014 and 2017, with 2017 recording the strongest sales performance.
+
+- **Customer segments contributed differently:** The dashboard shows differences in sales contribution across Consumer, Corporate, and Home Office segments, helping identify which customer groups generate the greatest revenue.
+
+- **Interactive analysis supports deeper insights:** Region, category, customer segment, and order-date filters allow users to investigate sales performance from multiple perspectives rather than relying only on overall totals.
 ## Business Recommendations
 
 Based on the analysis, the following recommendations can help improve sales performance and profitability:
