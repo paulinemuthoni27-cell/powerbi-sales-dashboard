@@ -93,15 +93,15 @@ Based on the analysis, the following recommendations can help improve sales perf
 
  ## Skills Demonstrated
 
-- Data cleaning and transformation using Power Query
-- Data modeling in Power BI
-- DAX measures and calculations
-- KPI development and performance tracking
-- Data visualization and dashboard design
-- Sales and profitability analysis
-- Business insights and storytelling with data
-- Interactive filtering and data exploration
-
+- **Power BI:** Dashboard development, interactive visualizations, KPI design, and business performance analysis
+- **Power Query:** Data cleaning, transformation, and preparation
+- **DAX:** Creating measures and calculations for Total Sales, Total Profit, Total Orders, and Profit Margin
+- **Data Analysis:** Identifying sales trends, regional performance, category performance, and customer-segment patterns
+- **Data Visualization:** Designing charts and KPI cards to communicate business insights clearly
+- **Business Intelligence:** Translating raw sales data into actionable business insights
+- **Interactive Reporting:** Using filters and slicers to support data exploration
+- **Microsoft Excel:** Data preparation and supporting analysis
+- **GitHub:** Version control, project organization, documentation, and portfolio presentation
 ## Project Outcome
 
 This project demonstrates how raw sales data can be transformed into an interactive business intelligence dashboard that supports performance monitoring and data-driven decision-making.
